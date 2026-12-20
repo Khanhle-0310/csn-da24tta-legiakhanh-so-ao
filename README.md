@@ -27,7 +27,7 @@ so-ao/
 │   ├── doc/            Báo cáo dạng Word
 │   ├── pdf/            Báo cáo dạng PDF
 │   ├── html/           Báo cáo dạng web, mở bằng trình duyệt
-│   ├── abs/            Slide trình bày
+│   ├── abs/            Slide trình bày, poster
 │   └── refs/           Danh mục tài liệu tham khảo
 └── README.md
 ```
