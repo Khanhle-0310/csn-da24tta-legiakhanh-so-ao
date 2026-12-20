@@ -26,6 +26,7 @@ so-ao/
 ├── thesis/             Tài liệu đồ án
 │   ├── doc/            Báo cáo dạng Word
 │   ├── pdf/            Báo cáo dạng PDF
+│   ├── html/           Báo cáo dạng web, mở bằng trình duyệt
 │   ├── abs/            Slide trình bày
 │   └── refs/           Danh mục tài liệu tham khảo
 └── README.md
