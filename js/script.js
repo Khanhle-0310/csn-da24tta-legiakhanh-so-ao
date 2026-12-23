@@ -1541,8 +1541,8 @@ const quickForm = (data, pond, tabs) => `<div class="card" id="quickForm">
       <h2>⚡ Ghi nhanh một lần đo · ${escapeHtml(pond.name)}</h2>
       ${tabs}
       <div class="form2"><label>Ngày<input id="ld" type="date" value="${todayString()}" max="${todayString()}"></label>
-      <label>Giờ<input id="lh" type="time" value="${nowTime()}"></label>
-      ${QUICK_METRICS.map(k => {
+      <label>Giờ<input id="lh" type="time" value="${nowTime()}"></label></div>
+      <div class="form2 nums">${QUICK_METRICS.map(k => {
     const t = LOG_TYPES[k];
     const prev = latestLog(data, pond.id, k);
     const r = rangeOf(pond, k);

@@ -486,6 +486,17 @@ textarea {
   margin-top: 4px;
 }
 
+/* Ô ngày, giờ: iOS tự đặt bề rộng tối thiểu nên ô tràn ra ngoài khung; cho co lại theo khung và canh chữ trái như các ô khác */
+input[type="date"],
+input[type="time"] {
+  min-width: 0;
+  max-width: 100%;
+}
+
+input::-webkit-date-and-time-value {
+  text-align: left;
+}
+
 /* ===== 8. DANH SÁCH, BIỂU ĐỒ, THÔNG BÁO ===== */
 .chips {
   display: flex;
@@ -888,6 +899,17 @@ body.locked main {
 
 .form2 > label {
   min-width: 0;
+}
+
+/* Điện thoại: mỗi ô một hàng, vì nửa hàng không đủ chỗ cho ngày dạng "ngày 23 thg 12, 2026" của iOS.
+   Riêng các ô số đo ngắn (.nums) vẫn giữ hai cột. */
+@media (max-width: 520px) {
+  .form2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .form2.nums {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
 }
 
 /* Dòng gợi ý (lần ghi trước, khoảng tham khảo) */
